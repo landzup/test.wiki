@@ -7,4 +7,4 @@ Welcome to the test wiki!
     var $divs = $('div');
     $divs.length // number of matches
     $divs[0] // returns the first element, no matter if the selection is single or multiple
-`
+
