@@ -4,21 +4,12 @@ Here's what the solution allows: $ is an alias of document.querySelectorAll, as 
 
 Sample HTML document to test DOM basic API:
 ```html
-<!doctype HTML>
-<html>
-    <head>
-        <title>Plug test</title>
-        <meta http-equiv="content-type" content="text/html; charset=utf-8" />
-    </head>
-    <body>
-        <div id="main">
-        </div>
-        
-        <div id="some">
-            <a href="#" class="selected">link</a>
-        </div>
-    </body>
-</html>
+<div id="main">
+</div>
+
+<div id="some">
+    <a href="#" class="selected">link</a>
+</div>
 ```
 
 ```javascript
