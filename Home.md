@@ -28,11 +28,11 @@ As either single or multiple matches are indexed and have length property, it is
 
 ```javascript
 $div.forEach(function(div, i) {
-    this.classList.add('selected');
+    div.classList.add('selected');
 });
 
 $a.forEach(function(a, i) {
-   this.classList.remove('selected'); 
+   a.classList.remove('selected'); 
 });
 ```
 
