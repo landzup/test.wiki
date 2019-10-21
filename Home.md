@@ -22,26 +22,26 @@ Sample HTML document to test DOM basic API:
 ```
 
 ```javascript
-$div = $('div'); // two DIVs found, it is a NodeList instance
+$div = $('div') // two DIVs found, it is a NodeList instance
 $div.length === 2 // true
 $div[0] // returns the first DIV
 
-$a = $('a'); // one element found, it is an Element instance
-$a.length === 1; // true
+$a = $('a') // one element found, it is an Element instance
+$a.length === 1 // true
 $a[0] // returns itself
 
-$p = $('p'); // no element found, empty NodeList
+$p = $('p') // no element found, empty NodeList
 ```
 
 As either single or multiple matches are indexed and have length property, it is possible iterating over them:
 
 ```javascript
-$div.forEach(function(div, index) {
-    $div.classList.add('selected');
+$div.forEach(function(div, i) {
+    this.classList.add('selected');
 });
 
-$a.forEach(function(a, index) {
-   $a.classList.remove('selected'); 
+$a.forEach(function(a, i) {
+   this.classList.remove('selected'); 
 });
 ```
 
