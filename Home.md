@@ -13,16 +13,20 @@ $divs[0] // returns the first element, no matter if the selection is single or m
 ```
 Sample HTML document to test DOM basic API:
 ```html
+<!doctype HTML>
 <html>
-<head>
-</head>
-<body>
-    <div id="main">
+    <head>
+        <title>Plug test</title>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    </head>
+    <body>
+        <div id="main">
+        </div>
+        
         <div id="some">
             <a href="#">link</a>
         </div>
-    </div>
-</body>
+    </body>
 </html>
 ```
 
