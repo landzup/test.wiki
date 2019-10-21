@@ -1,4 +1,5 @@
 Ever dreamt about playing with the DOM in a jQuery-like style, without having to import the whole library?
+
 Here's what the solution allows: $ is an alias of document.querySelectorAll, as well as other methods are also available on Element and NodeList instances.
 ```javascript
 $('html body > div').on('click', function(e) {
@@ -9,4 +10,28 @@ $('html body > div').on('click', function(e) {
 var $divs = $('div');
 console.log($divs.length + ' DIVs found'); // number of matches
 $divs[0] // returns the first element, no matter if the selection is single or multiple
+```
+Sample HTML document to test DOM basic API:
+```html
+<html>
+<head>
+</head>
+<body>
+    <div id="main">
+        <div id="some">
+            <a href="#">link</a>
+        </div>
+    </div>
+</body>
+</html>
+```
+
+```javascript
+$div = $('div'); // two DIVs found, so it is a NodeList instance
+$div.length === 2; // true
+
+$a = $('a'); // one element found, so it is an Element instance
+$a.length === 1; // true
+
+$p = $('p'); // no element found, empty NodeList
 ```
