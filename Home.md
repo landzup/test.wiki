@@ -15,7 +15,7 @@ Sample HTML document to test DOM basic API:
         </div>
         
         <div id="some">
-            <a href="#">link</a>
+            <a href="#" class="selected">link</a>
         </div>
     </body>
 </html>
@@ -31,7 +31,23 @@ $a.length === 1; // true
 $a[0] // returns itself
 
 $p = $('p'); // no element found, empty NodeList
+```
 
+As either single or multiple matches are indexed and have length property, it is possible iterating over them:
+
+```javascript
+$div.forEach(function(div, index) {
+    $div.classList.add('selected');
+});
+
+$a.forEach(function(a, index) {
+   $a.classList.remove('selected'); 
+});
+```
+
+Attaching events:
+
+```javascript
 // a simple click counter for DIVs:
 $('html body > div').on('click', function(e) {
     this.data = this.data || { click: 0 };
